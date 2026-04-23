@@ -1,0 +1,13 @@
+Category,Winner,Best Value,Criteria
+Embedding Time,Qdrant,56.874,Lower is Better
+Indexing Time,Chroma,0.063,Lower is Better
+Insertion Time,Milvus,7.855,Lower is Better
+Single Update Time,Milvus,0.007,Lower is Better
+Batch Update Time,Milvus,8.177,Lower is Better
+Single Delete Time,Milvus,0.009,Lower is Better
+Batch Delete Time,Milvus,1.58,Lower is Better
+Memory Usage (MB),Milvus,2173.977,Lower is Better
+Avg Latency,Weaviate,0.003,Lower is Better
+Throughput (queries/sec),Weaviate,16.293,Higher is Better
+Precision@5,Qdrant,0.86,Higher is Better
+Recall@5,Qdrant,0.98,Higher is Better

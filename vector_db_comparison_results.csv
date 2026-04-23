@@ -1,0 +1,5 @@
+Database,Embedding Time,Indexing Time,Insertion Time,Single Update Time,Batch Update Time,Single Delete Time,Batch Delete Time,Memory Usage (MB),Avg Latency,Throughput (queries/sec),Precision@5,Recall@5
+Qdrant,56.874,1.105,47.224,0.011,38.009,0.048,9.309,3339.816,0.0188,9.884,0.86,0.98
+Milvus,57.524,2.784,7.855,0.007,8.177,0.009,1.58,2173.977,0.0038,15.929,0.846,0.97
+Chroma,57.877,0.063,51.312,0.525,48.695,0.041,39.022,3152.191,0.0489,7.862,0.86,0.98
+Weaviate,58.268,0.224,15.191,1812.791,1812.791,0.018,3.006,2255.176,0.003,16.293,0.86,0.98
